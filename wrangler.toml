@@ -1,0 +1,13 @@
+name = "powermannew"
+main = "worker/index.ts"
+compatibility_date = "2026-12-16"
+workers_dev = true
+
+[build]
+command = "pnpm run build:cloudflare"
+
+[assets]
+directory = "./dist/public"
+binding = "ASSETS"
+run_worker_first = true
+html_handling = "none"

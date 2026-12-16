@@ -1,0 +1,7 @@
+{
+  "routes": [
+    { "path": "/", "title": "비닉스 센트립 | 필름형 복용주의사항" },
+    { "path": "/vitality-care", "title": "정력원 활력관리" },
+    { "path": "/mens-common-ground/:id", "title": "정력원 중년활력 정보" }
+  ]
+}
